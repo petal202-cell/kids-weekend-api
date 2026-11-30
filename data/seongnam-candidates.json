@@ -1,12 +1,12 @@
 {
   "source": "seongnam_city_hall_html",
-  "checked_at": "2026-11-29T11:40:06.247753+09:00",
+  "checked_at": "2026-11-30T11:58:33.794015+09:00",
   "selection": {
     "policy": "seongnam-tomorrow-or-weekend-month-v1",
     "timezone": "Asia/Seoul",
-    "registration_day": "2026-11-30",
-    "event_window_start": "2026-11-28",
-    "event_window_end": "2026-12-28"
+    "registration_day": "2026-12-01",
+    "event_window_start": "2026-12-05",
+    "event_window_end": "2027-01-05"
   },
   "sample_is_not_complete": false,
   "partial_scan": true,
@@ -83,61 +83,5 @@
       "error": "Event-detail required fields missing"
     }
   ],
-  "candidates": [
-    {
-      "id": "seongnam-6550",
-      "source": "seongnam_city_hall_html",
-      "source_id": "6550",
-      "title": "성남물빛정원 12월 12일 l 클래식과 국악이 만났을 때",
-      "category": "공연",
-      "audience": "초등이상",
-      "grade_status": "needs_review",
-      "place": "장소는 공식 안내 확인",
-      "district": "성남시",
-      "fee_label": "비용은 공식 안내 확인",
-      "description": "가야금으로 듣는 비발디의 겨울 , 장구 장단 위의 피아졸라 탱고 , 클래식과 국악의 경계를 허물고 소리와 가야금 , 바이올린 , 장구 , 피아노가 서로의 언어로 대화합니다 . 액을 막고 복을 비는 ‘ 액맥이타령 ’ 부터 판소리 ‘상사 ’ 까지 , 익숙한 선율과 우리 소리가 한 무대에서 만납니다 . 한 해의 끝에 따뜻한 위로를 , 새해에는 복을 음악으로 나누는 시간 . 12 월 12 일 토요일 저녁 6 시 , 성남물빛정원 뮤직홀에서 만나보세요 . 성남물빛정원 홈페이지 바로가기",
-      "source_fields": {
-        "분류": "공연",
-        "조회수": "359",
-        "참여대상": "초등이상",
-        "행사기간": "2026.12.12(토)",
-        "행사시간": "18:00 ~ 19:00",
-        "접수기간": "2026.11.30 00:00 ~ 2026.12.04 00:00",
-        "주관": "문화팀",
-        "문의": "031-729-2997",
-        "작성부서": "교육문화체육국 > 문화관광과 > 문화팀"
-      },
-      "event_start": "2026-12-12",
-      "event_end": "2026-12-12",
-      "registration_start": "2026-11-30T00:00:00+09:00",
-      "registration_end": "2026-12-04T00:00:00+09:00",
-      "registration_priority": "opening_tomorrow",
-      "registration_mode": "required",
-      "selection_policy": "seongnam-tomorrow-or-weekend-month-v1",
-      "event_period_raw": "2026.12.12(토)",
-      "registration_period_raw": "2026.11.30 00:00 ~ 2026.12.04 00:00",
-      "source_url": "https://www.seongnam.go.kr/pm010201/6550",
-      "booking_url": null,
-      "reference_links": [
-        "https://www.seongnam.go.kr/Vq3GtMc"
-      ],
-      "official_image_url": "https://www.seongnam.go.kr/pm010201/getThumImage?evntSn=6550",
-      "image_rights_status": "restricted_noncommercial_no_derivatives",
-      "license_raw": "공공누리 제4유형 : 출처표시 + 상업적 이용금지 + 변경금지",
-      "checked_at": "2026-11-29T11:40:06.247753+09:00",
-      "candidate": true,
-      "candidate_reason": "registration_opens_tomorrow",
-      "ready_for_draft": false,
-      "review_required": [
-        "실제 체험 내용",
-        "초1~3 참여 가능 여부",
-        "주말 회차",
-        "접수기간과 본문 일치 여부",
-        "예약 경로",
-        "이미지 이용조건"
-      ],
-      "remaining_seats": null,
-      "weekend_session_verified": false
-    }
-  ]
+  "candidates": []
 }
