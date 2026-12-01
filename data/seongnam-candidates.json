@@ -1,10 +1,10 @@
 {
   "source": "seongnam_city_hall_html",
-  "checked_at": "2026-11-30T11:58:33.794015+09:00",
+  "checked_at": "2026-12-01T19:13:30.293248+09:00",
   "selection": {
     "policy": "seongnam-tomorrow-or-weekend-month-v1",
     "timezone": "Asia/Seoul",
-    "registration_day": "2026-12-01",
+    "registration_day": "2026-12-02",
     "event_window_start": "2026-12-05",
     "event_window_end": "2027-01-05"
   },
@@ -13,58 +13,13 @@
   "scan_complete": false,
   "errors": [
     {
-      "source_id": "6554",
-      "title": "신영철 원장의 알기쉬운 중독 이야기 (성남시중독관리통합지원센터 주민대상교육)",
-      "error": "Event-detail required fields missing"
-    },
-    {
-      "source_id": "6557",
-      "title": "2026년 희망성남 토크콘서트 6강 ㅡ 윤대현 교수",
-      "error": "Event-detail required fields missing"
-    },
-    {
-      "source_id": "6559",
-      "title": "2027년 여성플러스센터 창업지원실 입주기업 모집 공고",
-      "error": "Event-detail required fields missing"
-    },
-    {
       "source_id": "6540",
       "title": "2026년 건강도시 공모전 결과 및 수상작 공개",
       "error": "Event-detail required fields missing"
     },
     {
-      "source_id": "6555",
-      "title": "결혼준비학교 참여자 모집 안내(성남시 가족센터)",
-      "error": "Event-detail required fields missing"
-    },
-    {
-      "source_id": "6561",
-      "title": "제2회 성남시 창의도시계획 공모전 수상후보작 공개",
-      "error": "Event-detail required fields missing"
-    },
-    {
-      "source_id": "6545",
-      "title": "2026년 경기도 골목상권 공동체 신규 지정 모집 공고 알림",
-      "error": "Event-detail required fields missing"
-    },
-    {
-      "source_id": "5033",
-      "title": "「노쇠 늦추GO! 건강 챙기GO!」프로그램 참가자 모집 안내",
-      "error": "Event-detail required fields missing"
-    },
-    {
       "source_id": "6217",
       "title": "2026년 하반기 분당구보건소 '시민건강강좌' 개최 안내",
-      "error": "Event-detail required fields missing"
-    },
-    {
-      "source_id": "6006",
-      "title": "스마트 창업 K-이커머스 과정 교육생 모집",
-      "error": "Event-detail required fields missing"
-    },
-    {
-      "source_id": "6005",
-      "title": "해외쇼핑몰셀러 전문가 과정 교육생 모집",
       "error": "Event-detail required fields missing"
     },
     {
