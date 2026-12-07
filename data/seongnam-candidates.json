@@ -1,17 +1,22 @@
 {
   "source": "seongnam_city_hall_html",
-  "checked_at": "2026-12-06T11:47:27.110729+09:00",
+  "checked_at": "2026-12-07T11:54:26.088263+09:00",
   "selection": {
     "policy": "seongnam-tomorrow-or-weekend-month-v1",
     "timezone": "Asia/Seoul",
-    "registration_day": "2026-12-07",
-    "event_window_start": "2026-12-05",
-    "event_window_end": "2027-01-05"
+    "registration_day": "2026-12-08",
+    "event_window_start": "2026-12-12",
+    "event_window_end": "2027-01-12"
   },
   "sample_is_not_complete": false,
   "partial_scan": true,
   "scan_complete": false,
   "errors": [
+    {
+      "source_id": "6581",
+      "title": "2026년 희망성남 토크콘서트 7강 ㅡ 서은국 교수",
+      "error": "Event-detail required fields missing"
+    },
     {
       "source_id": "6540",
       "title": "2026년 건강도시 공모전 결과 및 수상작 공개",
@@ -40,61 +45,6 @@
   ],
   "candidates": [
     {
-      "id": "seongnam-6551",
-      "source": "seongnam_city_hall_html",
-      "source_id": "6551",
-      "title": "성남물빛정원 12월 19일 l 피아노 트리오의 아듀,2026",
-      "category": "공연",
-      "audience": "초등이상",
-      "grade_status": "needs_review",
-      "place": "장소는 공식 안내 확인",
-      "district": "성남시",
-      "fee_label": "비용은 공식 안내 확인",
-      "description": "헝가리의 집시 선율에서 부에노스아이레스의 탱고까지 . 첼로 , 바이올린 , 피아노가 춤의 기억을 따라 떠나는 겨울 음악 여행입니다 . 포퍼의 헝가리 랩소디와 라벨의 치간느가 뜨거운 기교를 펼치고 , 드뷔시의 달빛이 그 사이에 고요한 쉼표를 남깁니다 . 마지막은 세 연주자가 함께하는 피아졸라의 부에노스아이레스의 사계 . 봄 , 여름 , 겨울 . 항구 도시의 세 계절이 탱고 리듬으로 펼쳐집니다 . 열정과 서정이 교차하는 한 해의 끝을 물빛정원에서 만나보세요 . 성남물빛정원 홈페이지 바로가기",
-      "source_fields": {
-        "분류": "공연",
-        "조회수": "540",
-        "참여대상": "초등이상",
-        "행사기간": "2026.12.19(토)",
-        "행사시간": "18:00 ~ 19:00",
-        "접수기간": "2026.12.07 00:00 ~ 2026.12.11 00:00",
-        "주관": "문화팀",
-        "문의": "031-729-2997",
-        "작성부서": "교육문화체육국 > 문화관광과 > 문화팀"
-      },
-      "event_start": "2026-12-19",
-      "event_end": "2026-12-19",
-      "registration_start": "2026-12-07T00:00:00+09:00",
-      "registration_end": "2026-12-11T00:00:00+09:00",
-      "registration_priority": "opening_tomorrow",
-      "registration_mode": "required",
-      "selection_policy": "seongnam-tomorrow-or-weekend-month-v1",
-      "event_period_raw": "2026.12.19(토)",
-      "registration_period_raw": "2026.12.07 00:00 ~ 2026.12.11 00:00",
-      "source_url": "https://www.seongnam.go.kr/pm010201/6551",
-      "booking_url": null,
-      "reference_links": [
-        "https://www.seongnam.go.kr/Vq3GtMc"
-      ],
-      "official_image_url": "https://www.seongnam.go.kr/pm010201/getThumImage?evntSn=6551",
-      "image_rights_status": "review_required",
-      "license_raw": "공공누리 4유형",
-      "checked_at": "2026-12-06T11:47:27.110729+09:00",
-      "candidate": true,
-      "candidate_reason": "registration_opens_tomorrow",
-      "ready_for_draft": false,
-      "review_required": [
-        "실제 체험 내용",
-        "초1~3 참여 가능 여부",
-        "주말 회차",
-        "접수기간과 본문 일치 여부",
-        "예약 경로",
-        "이미지 이용조건"
-      ],
-      "remaining_seats": null,
-      "weekend_session_verified": false
-    },
-    {
       "id": "seongnam-6580",
       "source": "seongnam_city_hall_html",
       "source_id": "6580",
@@ -108,7 +58,7 @@
       "description": "□ 꿀잼어린이극장 국악체험인형극 ‘팥죽할멈과 호랑이 ’ ○ 일 시 : 12 월 18 일(금) 1회차 16:00~17:00 2회차 19:00~20:00 ○ 장 소 :성남시육아종합지원센터 다함께 머뭄터(성남시 중원구 양현로 379, 지하1층) ○ 대 상 : 24 개월 이상 영유아가정",
       "source_fields": {
         "분류": "공연",
-        "조회수": "265",
+        "조회수": "382",
         "참여대상": "영유아가정",
         "행사기간": "2026.12.18(금)",
         "행사시간": "16:00 ~ 20:00",
@@ -132,7 +82,7 @@
       "official_image_url": "https://www.seongnam.go.kr/pm010201/getThumImage?evntSn=6580",
       "image_rights_status": "review_required",
       "license_raw": "공공누리 2유형",
-      "checked_at": "2026-12-06T11:47:27.110729+09:00",
+      "checked_at": "2026-12-07T11:54:26.088263+09:00",
       "candidate": true,
       "candidate_reason": "event_within_one_month",
       "ready_for_draft": false,
