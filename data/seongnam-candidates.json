@@ -1,10 +1,10 @@
 {
   "source": "seongnam_city_hall_html",
-  "checked_at": "2026-12-09T15:11:57.441632+09:00",
+  "checked_at": "2026-12-10T18:58:27.758382+09:00",
   "selection": {
     "policy": "seongnam-tomorrow-or-weekend-month-v1",
     "timezone": "Asia/Seoul",
-    "registration_day": "2026-12-10",
+    "registration_day": "2026-12-11",
     "event_window_start": "2026-12-12",
     "event_window_end": "2027-01-12"
   },
@@ -58,7 +58,7 @@
       "description": "□ 꿀잼어린이극장 국악체험인형극 ‘팥죽할멈과 호랑이 ’ ○ 일 시 : 12 월 18 일(금) 1회차 16:00~17:00 2회차 19:00~20:00 ○ 장 소 :성남시육아종합지원센터 다함께 머뭄터(성남시 중원구 양현로 379, 지하1층) ○ 대 상 : 24 개월 이상 영유아가정",
       "source_fields": {
         "분류": "공연",
-        "조회수": "585",
+        "조회수": "697",
         "참여대상": "영유아가정",
         "행사기간": "2026.12.18(금)",
         "행사시간": "16:00 ~ 20:00",
@@ -82,7 +82,7 @@
       "official_image_url": "https://www.seongnam.go.kr/pm010201/getThumImage?evntSn=6580",
       "image_rights_status": "review_required",
       "license_raw": "공공누리 2유형",
-      "checked_at": "2026-12-09T15:11:57.441632+09:00",
+      "checked_at": "2026-12-10T18:58:27.758382+09:00",
       "candidate": true,
       "candidate_reason": "event_within_one_month",
       "ready_for_draft": false,
