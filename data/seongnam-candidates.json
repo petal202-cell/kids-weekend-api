@@ -1,10 +1,10 @@
 {
   "source": "seongnam_city_hall_html",
-  "checked_at": "2026-12-12T20:31:46.497081+09:00",
+  "checked_at": "2026-12-13T18:18:15.352974+09:00",
   "selection": {
     "policy": "seongnam-tomorrow-or-weekend-month-v1",
     "timezone": "Asia/Seoul",
-    "registration_day": "2026-12-13",
+    "registration_day": "2026-12-14",
     "event_window_start": "2026-12-12",
     "event_window_end": "2027-01-12"
   },
@@ -45,6 +45,61 @@
   ],
   "candidates": [
     {
+      "id": "seongnam-6552",
+      "source": "seongnam_city_hall_html",
+      "source_id": "6552",
+      "title": "성남물빛정원 12월 26일 l 금난새의 송년음악회",
+      "category": "공연",
+      "audience": "초등이상",
+      "grade_status": "needs_review",
+      "place": "장소는 공식 안내 확인",
+      "district": "성남시",
+      "fee_label": "비용은 공식 안내 확인",
+      "description": "금난새 예술감독의 지휘와 해설로 한 해를 마무리한다 . 크리스마스 메들리로 문을 열고 로타의 현을 위한 협주곡 , 그리그의 피아노 협주곡 , 로드리고의 아랑후에스 협주곡 , 갈리아노의 탱고 , 바르톡의 루마니아 민속 춤곡으로 이어진다 . 이탈리아 , 노르웨이 , 스페인 , 프랑스 , 헝가리의 음악이 한 무대에 놓이며, 피아노 찰리 올브라이트 , 기타 지익환 , 반도네온 김종완이 차례로 협연한다 . 익숙한 선율과 새로운 음색이 함께하는 연말의 저녁 , 소중한 사람과 송년의 시간을 나누기에 좋은 무대다 . 성남물빛정원 홈페이지 바로가기",
+      "source_fields": {
+        "분류": "공연",
+        "조회수": "1128",
+        "참여대상": "초등이상",
+        "행사기간": "2026.12.26(토)",
+        "행사시간": "18:00 ~ 19:00",
+        "접수기간": "2026.12.14 00:00 ~ 2026.12.18 00:00",
+        "주관": "문화팀",
+        "문의": "031-729-2997",
+        "작성부서": "교육문화체육국 > 문화관광과 > 문화팀"
+      },
+      "event_start": "2026-12-26",
+      "event_end": "2026-12-26",
+      "registration_start": "2026-12-14T00:00:00+09:00",
+      "registration_end": "2026-12-18T00:00:00+09:00",
+      "registration_priority": "opening_tomorrow",
+      "registration_mode": "required",
+      "selection_policy": "seongnam-tomorrow-or-weekend-month-v1",
+      "event_period_raw": "2026.12.26(토)",
+      "registration_period_raw": "2026.12.14 00:00 ~ 2026.12.18 00:00",
+      "source_url": "https://www.seongnam.go.kr/pm010201/6552",
+      "booking_url": null,
+      "reference_links": [
+        "https://www.seongnam.go.kr/Vq3GtMc"
+      ],
+      "official_image_url": "https://www.seongnam.go.kr/pm010201/getThumImage?evntSn=6552",
+      "image_rights_status": "review_required",
+      "license_raw": "공공누리 4유형",
+      "checked_at": "2026-12-13T18:18:15.352974+09:00",
+      "candidate": true,
+      "candidate_reason": "registration_opens_tomorrow",
+      "ready_for_draft": false,
+      "review_required": [
+        "실제 체험 내용",
+        "초1~3 참여 가능 여부",
+        "주말 회차",
+        "접수기간과 본문 일치 여부",
+        "예약 경로",
+        "이미지 이용조건"
+      ],
+      "remaining_seats": null,
+      "weekend_session_verified": false
+    },
+    {
       "id": "seongnam-6580",
       "source": "seongnam_city_hall_html",
       "source_id": "6580",
@@ -58,7 +113,7 @@
       "description": "□ 꿀잼어린이극장 국악체험인형극 ‘팥죽할멈과 호랑이 ’ ○ 일 시 : 12 월 18 일(금) 1회차 16:00~17:00 2회차 19:00~20:00 ○ 장 소 :성남시육아종합지원센터 다함께 머뭄터(성남시 중원구 양현로 379, 지하1층) ○ 대 상 : 24 개월 이상 영유아가정",
       "source_fields": {
         "분류": "공연",
-        "조회수": "872",
+        "조회수": "938",
         "참여대상": "영유아가정",
         "행사기간": "2026.12.18(금)",
         "행사시간": "16:00 ~ 20:00",
@@ -82,7 +137,7 @@
       "official_image_url": "https://www.seongnam.go.kr/pm010201/getThumImage?evntSn=6580",
       "image_rights_status": "review_required",
       "license_raw": "공공누리 2유형",
-      "checked_at": "2026-12-12T20:31:46.497081+09:00",
+      "checked_at": "2026-12-13T18:18:15.352974+09:00",
       "candidate": true,
       "candidate_reason": "event_within_one_month",
       "ready_for_draft": false,
