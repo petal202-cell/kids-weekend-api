@@ -1,6 +1,6 @@
 {
   "source": "seongnam_city_hall_html",
-  "checked_at": "2026-12-16T00:45:07.585506+09:00",
+  "checked_at": "2026-12-16T18:38:01.977639+09:00",
   "selection": {
     "policy": "seongnam-tomorrow-or-weekend-month-v1",
     "timezone": "Asia/Seoul",
@@ -40,6 +40,11 @@
     {
       "source_id": "3629",
       "title": "2026년 경력보유여성 취·창업지원 디딤돌 동아리 모집",
+      "error": "Event-detail required fields missing"
+    },
+    {
+      "source_id": "6583",
+      "title": "2027 성남다움 공유학교 교육생 모집",
       "error": "Event-detail required fields missing"
     }
   ],
