@@ -1,10 +1,10 @@
 {
   "source": "seongnam_city_hall_html",
-  "checked_at": "2026-12-18T10:00:58.255506+09:00",
+  "checked_at": "2026-12-20T09:04:55.153616+09:00",
   "selection": {
     "policy": "seongnam-tomorrow-or-weekend-month-v1",
     "timezone": "Asia/Seoul",
-    "registration_day": "2026-12-19",
+    "registration_day": "2026-12-21",
     "event_window_start": "2026-12-19",
     "event_window_end": "2027-01-19"
   },
